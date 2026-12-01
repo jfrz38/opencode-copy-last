@@ -68,15 +68,15 @@
   },
   "devDependencies": {
     "@jfrz38/clean-architecture-highlighter-cli": "0.1.0",
-    "@opencode-ai/plugin": "1.19.4",
-    "@opencode/plugin": "2.1.4",
-    "@types/node": "26.6.5",
-    "eslint": "10.13.0",
+    "@opencode-ai/plugin": "1.19.6",
+    "@opencode/plugin": "2.4.1",
+    "@types/node": "26.6.6",
+    "eslint": "10.15.0",
     "husky": "9.1.7",
-    "lint-staged": "17.6.0",
+    "lint-staged": "17.6.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vitest": "5.0.5"
+    "typescript-eslint": "8.74.0",
+    "vitest": "5.1.1"
   },
   "lint-staged": {
     "*.{ts,tsx,js,jsx,mjs,cjs}": "eslint --fix"
